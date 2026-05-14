@@ -1,0 +1,9 @@
+res://src/main/SpaceGame.gd
+res://src/simulation/GravitySystem.gd
+res://src/simulation/Spacecraft.gd
+res://src/ui/FlightHud.gd
+res://src/visuals/TrajectoryRenderer.gd
+res://src/simulation/CelestialBody.gd
+res://src/camera/OrbitalCamera.gd
+res://src/tests/SmokeTest.gd
+res://src/ui/MainMenu.gd
